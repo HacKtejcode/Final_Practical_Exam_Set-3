@@ -1,4 +1,4 @@
-Library Management System - In Progress
+Library Management System - Completed
 Online Examination Portal - Completed
 Student Attendance System - In Progress
 College Event Management - Completed
